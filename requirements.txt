@@ -1,0 +1,10 @@
+# The core harness (HTTP client, caching, scoring scaffold) uses only the Python
+# standard library, so `python run.py --smoke` and the unit test need nothing here.
+#
+# Two libraries are needed for the real benchmark:
+#   datasets  loads GSM8K and MATH-500 from the Hugging Face Hub
+#   sympy     checks symbolic answer equivalence for MATH (e.g. 3/2 == 1.5)
+#
+# Python 3.10 or newer is required for the `X | None` type syntax.
+datasets>=2.18
+sympy>=1.12

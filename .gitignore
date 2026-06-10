@@ -1,0 +1,26 @@
+# secrets
+.env
+
+# generated experiment artifacts (config-hashed runs + on-disk response cache)
+runs/
+results/
+data/cache/
+external/
+
+# local working notes, not part of the release
+tasks/
+
+# python / build
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+dist/
+build/
+*.egg-info/
+
+# os
+.DS_Store
+*.lock
